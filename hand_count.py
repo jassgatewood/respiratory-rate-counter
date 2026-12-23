@@ -1,4 +1,11 @@
-"""Plays the measured minute so the user can count before seeing the answer."""
+"""Plays the measured minute so the user can count before seeing the answer.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import time
 

@@ -1,4 +1,11 @@
-"""Saves a picture or video of every step."""
+"""Saves a picture or video of every step.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import cv2
 import numpy as np

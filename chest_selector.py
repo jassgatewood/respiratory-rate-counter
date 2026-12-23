@@ -1,4 +1,11 @@
-"""Lets the user draw a box on the chest."""
+"""Lets the user draw a box on the chest.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import os
 import sys

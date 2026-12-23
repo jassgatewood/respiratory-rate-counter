@@ -1,4 +1,11 @@
-"""Finds the breathing rate two ways: with the FFT, and with a loop."""
+"""Finds the breathing rate two ways: with the FFT, and with a loop.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import math
 

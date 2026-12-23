@@ -1,4 +1,10 @@
-"""Respiratory Rate Counter.
+"""Runs every step, from the video to the breathing rate.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
 
 Measures a resting dog's respiratory rate from a video.
 Run it with:  python main.py videos/billie_02.mp4

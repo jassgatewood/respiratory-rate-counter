@@ -1,4 +1,11 @@
-"""Follows patches of fur to measure how the chest moves."""
+"""Follows patches of fur to measure how the chest moves.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import cv2
 import numpy as np

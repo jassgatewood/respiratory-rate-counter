@@ -1,4 +1,11 @@
-"""Cleans the wave so only breathing speeds are left."""
+"""Cleans the wave so only breathing speeds are left.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 from scipy.signal import butter, sosfiltfilt
 

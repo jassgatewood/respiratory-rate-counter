@@ -1,4 +1,11 @@
-"""Opens the video and hands back its frames."""
+"""Opens the video and hands back its frames.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import cv2
 

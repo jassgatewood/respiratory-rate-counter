@@ -1,4 +1,11 @@
-"""Counts breaths by finding the top of each wave, and checks the answer."""
+"""Counts breaths by finding the top of each wave, and checks the answer.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import numpy as np
 from scipy.signal import find_peaks

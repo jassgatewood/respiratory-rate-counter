@@ -231,4 +231,4 @@ This is a learning project, not a medical device. It should not be used to diagn
 
 Jass Gatewood, CVT
 
-[jassgatewood.com](https://jassgatewood.com) | [github.com/jassgatewood](https://github.com/jassgatewood)
+[jass.gatewood@gmail.com](mailto:jass.gatewood@gmail.com) | [jassgatewood.com](https://jassgatewood.com) | [github.com/jassgatewood](https://github.com/jassgatewood)

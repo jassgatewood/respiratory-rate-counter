@@ -1,4 +1,11 @@
-"""Draws the wave and the FFT as pictures."""
+"""Draws the wave and the FFT as pictures.
+
+Respiratory Rate Counter
+Author:  Jass Gatewood, CVT
+Contact: jass.gatewood@gmail.com
+Website: jassgatewood.com
+Created: December 2026
+"""
 
 import matplotlib
 
