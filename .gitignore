@@ -1,0 +1,9 @@
+videos/
+results/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+page_notes.md
+.venv/
+__pycache__/
