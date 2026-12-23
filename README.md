@@ -4,6 +4,26 @@ A small Python project that measures a sleeping dog's respiratory rate (breaths 
 
 **Status:** Working. Tested on two videos of one dog.
 
+## Video rules
+
+The program checks these and gives no reading when they are not met:
+- 75 to 95 seconds long. Aim for 85.
+- Enough light to see the fur.
+- A chest that visibly moves in the video.
+
+The program cannot check these, and breaking them can give a wrong number:
+- One dog, asleep or resting on its side.
+- Film from the side, at the height of the chest.
+- Prop the camera on something steady. Do not hold it.
+- Turn the phone sideways.
+- Fill most of the picture with the chest.
+- Start over if the dog rolls over or gets up.
+- No panting. The program is not made for it.
+
+Best settings: 1080p at 30 frames per second. 4K and 60 also work.
+The first 15 seconds are skipped so everything can settle. The next 60 are
+measured.
+
 ## Why I am building this
 
 I am an emergency and ICU veterinary nurse and an electrical and computer engineering student. Breathing rate is one of the first things I check on a patient. Owners of dogs with heart disease are often asked to count sleeping breaths at home, because a rising rate can be an early sign of trouble.
@@ -55,16 +75,6 @@ A study of 114 healthy adult dogs found an average sleeping rate of 13 breaths p
 
 `breathing_rate.py` also has the same check written out as a loop. It scores each breathing speed by multiplying and adding, which is the idea behind the Discrete Fourier Transform (DFT).
 
-## Recording a video
-
-- Film one sleeping dog from the side.
-- Prop the phone on something steady.
-- Fill most of the frame with the chest.
-- Keep a light on so the fur is easy to see.
-- Turn the phone sideways.
-- Use 1080p at 30 frames per second. Larger 4K video is shrunk automatically, and 60 frames per second also works.
-- Record for about 85 seconds. The first 15 seconds are cut so everything can settle, and the next 60 are measured.
-
 ## Running it
 
 These steps start from nothing. They work on Mac, Linux and Windows.
@@ -73,7 +83,7 @@ These steps start from nothing. They work on Mac, Linux and Windows.
 
 - Python 3. It was tested on Python 3.12. Check the version with `python3 --version` (Mac/Linux) or `py --version` (Windows).
 - Git, to download the code.
-- A video of a sleeping dog, about 85 seconds long. See [Recording a video](#recording-a-video).
+- A video of a sleeping dog, about 85 seconds long. See [Video rules](#video-rules).
 
 ### 2. Download the code
 
